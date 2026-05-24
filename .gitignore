@@ -1,0 +1,42 @@
+# macOS / editor noise
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Conda / virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docking generated outputs
+*/dock_modern/
+*/dock_obabel/
+*/dock_meeko/
+*/dock_parallel/
+*/dock_py/
+*/dock/
+*.log
+dock_*.pdbqt
+dock_*.pdb
+*_scores.tsv
+summary.csv
+
+# Build artifacts from bundled legacy packages
+build/
+dist/
+*.egg-info/
+
+# Large local archives. Keep source files in folders instead.
+*.zip

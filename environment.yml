@@ -1,0 +1,20 @@
+name: docking
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - rdkit
+  - openbabel
+  - meeko>=0.6.1
+  - vina
+  - pdbfixer
+  - openmm
+  - pymol-open-source
+  - ipykernel
+  - jupyterlab
+  - pip:
+      - -e ./docking_exercise_matrial/PBI
+      - -e ./docking_exercise_matrial/AutoDockTools_py3
